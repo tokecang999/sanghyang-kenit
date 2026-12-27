@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanghyang Kenit — Beyond The Landscape</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --terracotta: #D15B27;
+      --earth: #68563E;
+      --river: #2B6E8C;
+      --cream: #F2ECE1;
+      --charcoal: #1F2421;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--cream);
+      color: var(--charcoal);
+      overflow-x: hidden;
+    }
+    .font-serif-editorial {
+      font-family: 'Cormorant Garamond', serif;
+    }
+    .modal-enter {
+      animation: fadeUp 0.25s ease-out;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- 1. NAVIGATION -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-[#1F2421]/65 backdrop-blur-md border-b border-white/10 text-[#F2ECE1]">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between text-xs tracking-widest uppercase">
+      <a href="#hero" class="font-bold tracking-[0.2em]">Sanghyang Kenit</a>
+      <nav class="hidden md:flex items-center gap-8 text-[#F2ECE1]/85">
+        <a href="#ekspedisi" class="hover:text-[#D15B27] transition">Ekspedisi</a>
+        <a href="#dualitas" class="hover:text-[#D15B27] transition">Dua Dunia</a>
+        <a href="#proses" class="hover:text-[#D15B27] transition">Proses</a>
+        <a href="#fasilitas" class="hover:text-[#D15B27] transition">Fasilitas</a>
+      </nav>
+      <a href="#kontak" class="px-4 py-2 bg-[#D15B27] hover:bg-[#b84c1e] text-white font-semibold rounded-sm transition">
+        Tanya Pengelola
+      </a>
+    </div>
+  </header>
+
+  <!-- 2. HERO FULL-BLEED EDITORIAL -->
+  <section id="hero" class="relative min-h-screen flex items-end pb-16 sm:pb-24 px-6 bg-[#1F2421] text-[#F2ECE1] overflow-hidden">
+    <!-- TODO: Pastikan IMG_4705.jpg ada di dalam folder images/ -->
+    <img src="images/IMG_4705.jpg" alt="Sanghyang Kenit Hero" class="absolute inset-0 w-full h-full object-cover object-center" />
+    <div class="absolute inset-0 bg-gradient-to-t from-[#1F2421] via-[#1F2421]/45 to-[#1F2421]/20"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+      <div class="lg:col-span-8">
+        <p class="text-xs uppercase tracking-[0.28em] text-[#D15B27] font-semibold mb-4">
+          Kampanye Edukasi Geowisata Karst • Rajamandala, Bandung Barat
+        </p>
+        <h1 class="font-serif-editorial text-5xl sm:text-7xl lg:text-8xl font-semibold leading-[0.95] tracking-tight">
+          Beyond The <br/><span class="italic font-medium text-[#F2ECE1]/90">Landscape.</span>
+        </h1>
+      </div>
+      <div class="lg:col-span-4 space-y-5">
+        <p class="text-sm leading-relaxed text-[#F2ECE1]/85">
+          “Temukan Lebih dari yang Terlihat.” Sebuah perjalanan visual dari tebing laut purba yang dipahat Sungai Citarum menuju lorong karst bawah tanah.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#ekspedisi" class="px-5 py-3 bg-[#D15B27] text-white text-xs font-semibold uppercase tracking-widest rounded-sm hover:bg-[#b84c1e] transition">
+            Mulai Ekspedisi
+          </a>
+          <button onclick="openDetail('formasi')" class="px-5 py-3 border border-[#F2ECE1]/40 text-[#F2ECE1] text-xs font-semibold uppercase tracking-widest rounded-sm hover:bg-white/10 transition">
+            Info Geologi
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. HIGHLIGHT 4 PILAR -->
+  <section id="ekspedisi" class="bg-[#F2ECE1] text-[#1F2421] py-20 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 border-b border-[#68563E]/25 pb-6">
+        <div>
+          <span class="text-xs uppercase tracking-[0.25em] text-[#D15B27] font-semibold">Pengantar</span>
+          <h2 class="font-serif-editorial text-4xl sm:text-5xl font-semibold mt-1">Peta Ekspedisi Vertikal</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-[#68563E] max-w-sm">
+          Pilih bagian di bawah untuk membaca detail singkat tanpa memenuhi layar dengan teks panjang.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-[#68563E]/25 border border-[#68563E]/25">
+        <button onclick="openDetail('formasi')" class="bg-[#F2ECE1] p-7 text-left hover:bg-white transition group">
+          <span class="text-xs font-bold tracking-widest text-[#D15B27]">01</span>
+          <h3 class="font-serif-editorial text-2xl font-semibold mt-3 group-hover:text-[#D15B27] transition">Formasi Rajamandala</h3>
+          <p class="text-xs text-[#68563E] mt-2 leading-relaxed">Laut dangkal purba berumur ±25 juta tahun lalu.</p>
+          <span class="inline-block text-[11px] font-semibold uppercase tracking-wider mt-5 text-[#1F2421] border-b border-[#1F2421]/30">Baca detail</span>
+        </button>
+
+        <button onclick="openDetail('titik2')" class="bg-[#F2ECE1] p-7 text-left hover:bg-white transition group">
+          <span class="text-xs font-bold tracking-widest text-[#2B6E8C]">02</span>
+          <h3 class="font-serif-editorial text-2xl font-semibold mt-3 group-hover:text-[#2B6E8C] transition">Zona Luar (Sungai)</h3>
+          <p class="text-xs text-[#68563E] mt-2 leading-relaxed">Tebing <em>bedding</em> &amp; alur <em>karren</em> akibat abrasi Citarum.</p>
+          <span class="inline-block text-[11px] font-semibold uppercase tracking-wider mt-5 text-[#1F2421] border-b border-[#1F2421]/30">Baca detail</span>
+        </button>
+
+        <button onclick="openDetail('titik4')" class="bg-[#F2ECE1] p-7 text-left hover:bg-white transition group">
+          <span class="text-xs font-bold tracking-widest text-[#68563E]">03</span>
+          <h3 class="font-serif-editorial text-2xl font-semibold mt-3 group-hover:text-[#68563E] transition">Zona Dalam (Gua)</h3>
+          <p class="text-xs text-[#68563E] mt-2 leading-relaxed">Lorong gelap, speleotem, dan jangkrik gua.</p>
+          <span class="inline-block text-[11px] font-semibold uppercase tracking-wider mt-5 text-[#1F2421] border-b border-[#1F2421]/30">Baca detail</span>
+        </button>
+
+        <button onclick="openDetail('konservasi')" class="bg-[#F2ECE1] p-7 text-left hover:bg-white transition group">
+          <span class="text-xs font-bold tracking-widest text-[#D15B27]">04</span>
+          <h3 class="font-serif-editorial text-2xl font-semibold mt-3 group-hover:text-[#D15B27] transition">Etika Konservasi</h3>
+          <p class="text-xs text-[#68563E] mt-2 leading-relaxed">Foto boleh, menyentuh batuan jangan.</p>
+          <span class="inline-block text-[11px] font-semibold uppercase tracking-wider mt-5 text-[#1F2421] border-b border-[#1F2421]/30">Baca detail</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. DUALITAS VISUAL -->
+  <section id="dualitas" class="bg-[#1F2421] text-[#F2ECE1] py-20 px-6">
+    <div class="max-w-7xl mx-auto space-y-14">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-xs uppercase tracking-[0.25em] text-[#D15B27] font-semibold">Menyusuri Dua Dunia</span>
+        <h2 class="font-serif-editorial text-4xl sm:text-5xl font-semibold mt-2">
+          Terang Sungai vs Gelap Perut Bumi
+        </h2>
+      </div>
+
+      <!-- Baris 1: Zona Luar (Sementara pakai IMG_4705.jpg, nanti tinggal ganti file) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 aspect-[16/10] bg-[#68563E]/30 overflow-hidden relative border border-[#F2ECE1]/10">
+          <!-- TODO: Ganti dengan foto Zona Luar favorit Anda -->
+          <img src="images/IMG_4705.jpg" alt="Zona Luar Sanghyang Kenit" class="w-full h-full object-cover object-center" />
+        </div>
+        <div class="lg:col-span-5 space-y-4">
+          <span class="text-xs uppercase tracking-[0.2em] text-[#2B6E8C] font-semibold">Zona Luar • Erosi Mekanik</span>
+          <h3 class="font-serif-editorial text-3xl sm:text-4xl font-semibold leading-tight">
+            Dinding Laut Purba yang Dipahat Arus Sungai
+          </h3>
+          <p class="text-sm text-[#F2ECE1]/75 leading-relaxed">
+            Paparan matahari penuh menyingkap lapisan batugamping (<em>bedding</em>) dan alur mikro (<em>karren</em>) pasca pengalihan sebagian debit Sungai Citarum.
+          </p>
+          <button onclick="openDetail('titik2')" class="px-5 py-2.5 border border-[#D15B27] text-[#D15B27] hover:bg-[#D15B27] hover:text-white text-xs font-semibold uppercase tracking-widest rounded-sm transition">
+            Baca Selengkapnya
+          </button>
+        </div>
+      </div>
+
+      <!-- Baris 2: Zona Dalam -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-5 space-y-4 order-2 lg:order-1">
+          <span class="text-xs uppercase tracking-[0.2em] text-[#D15B27] font-semibold">Zona Dalam • Karstifikasi</span>
+          <h3 class="font-serif-editorial text-3xl sm:text-4xl font-semibold leading-tight">
+            Ruang Bawah Tanah yang Diukir Tetesan Waktu
+          </h3>
+          <p class="text-sm text-[#F2ECE1]/75 leading-relaxed">
+            Di dalam lorong gua yang gelap, air hujan dan CO₂ melarutkan batugamping hingga menumbuhkan stalaktit, stalakmit, serta menjadi habitat jangkrik gua.
+          </p>
+          <button onclick="openDetail('titik5')" class="px-5 py-2.5 border border-[#D15B27] text-[#D15B27] hover:bg-[#D15B27] hover:text-white text-xs font-semibold uppercase tracking-widest rounded-sm transition">
+            Baca Selengkapnya
+          </button>
+        </div>
+        <div class="lg:col-span-7 aspect-[16/10] bg-[#1F2421] overflow-hidden relative border border-[#F2ECE1]/10 order-1 lg:order-2">
+          <img src="images/IMG_4744.jpg" alt="Lorong Gua Zona Dalam Sanghyang Kenit" class="w-full h-full object-cover object-center" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. GALERI 3 KOLOM BERSUDUT TEGAS -->
+  <section class="bg-[#F2ECE1] py-20 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="group">
+          <div class="aspect-[4/5] bg-[#1F2421] overflow-hidden">
+            <!-- TODO: Ganti dengan foto Mulut Gua / Caving -->
+            <img src="images/IMG_4747.jpg" alt="Aktivitas Caving Sanghyang Kenit" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="mt-4 flex items-center justify-between">
+            <div>
+              <h4 class="font-serif-editorial text-xl font-semibold">Ambang Mulut Gua</h4>
+              <p class="text-xs text-[#68563E]">Titik wajib helm, headlamp &amp; pemandu.</p>
+            </div>
+            <button onclick="openDetail('titik3')" class="text-xs font-bold text-[#D15B27] uppercase tracking-wider">Detail</button>
+          </div>
+        </article>
+
+        <article class="group">
+          <div class="aspect-[4/5] bg-[#2B6E8C]/20 overflow-hidden">
+            <!-- TODO: Ganti dengan foto Aliran Sungai Citarum -->
+            <img src="images/IMG_4717.jpg" alt="Tekstur Batuan Karst Sanghyang Kenit" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="mt-4 flex items-center justify-between">
+            <div>
+              <h4 class="font-serif-editorial text-xl font-semibold">Tekstur Batuan Purba</h4>
+              <p class="text-xs text-[#68563E]">Dipahat arus &amp; tetesan mineral alami.</p>
+            </div>
+            <button onclick="openDetail('titik2')" class="text-xs font-bold text-[#2B6E8C] uppercase tracking-wider">Detail</button>
+          </div>
+        </article>
+
+        <article class="group">
+          <div class="aspect-[4/5] bg-[#1F2421] overflow-hidden">
+            <img src="images/IMG_4716.jpg" alt="Stalaktit Zona Dalam Sanghyang Kenit" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="mt-4 flex items-center justify-between">
+            <div>
+              <h4 class="font-serif-editorial text-xl font-semibold">Konservasi Karst</h4>
+              <p class="text-xs text-[#68563E]">Minyak tangan menghentikan mineral.</p>
+            </div>
+            <button onclick="openDetail('konservasi')" class="text-xs font-bold text-[#D15B27] uppercase tracking-wider">Detail</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PROSES ALAMI 4 TAHAP -->
+  <section id="proses" class="bg-[#68563E] text-[#F2ECE1] py-20 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="mb-12">
+        <span class="text-xs uppercase tracking-[0.25em] text-[#F2ECE1]/70 font-semibold">Lini Masa Geologi</span>
+        <h2 class="font-serif-editorial text-4xl sm:text-5xl font-semibold mt-1">Proses Alami Jutaan Tahun</h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 border-t border-[#F2ECE1]/25 pt-8">
+        <div>
+          <div class="font-serif-editorial text-4xl text-[#D15B27] font-semibold">01</div>
+          <h3 class="font-semibold text-sm uppercase tracking-wider mt-2">Laut Dangkal Purba</h3>
+          <p class="text-xs text-[#F2ECE1]/80 mt-2 leading-relaxed">Endapan terumbu karang Formasi Rajamandala (±25 juta tahun lalu).</p>
+        </div>
+        <div>
+          <div class="font-serif-editorial text-4xl text-[#D15B27] font-semibold">02</div>
+          <h3 class="font-semibold text-sm uppercase tracking-wider mt-2">Pengangkatan Tektonik</h3>
+          <p class="text-xs text-[#F2ECE1]/80 mt-2 leading-relaxed">Dasar laut terangkat menjadi gugusan perbukitan batugamping.</p>
+        </div>
+        <div>
+          <div class="font-serif-editorial text-4xl text-[#D15B27] font-semibold">03</div>
+          <h3 class="font-semibold text-sm uppercase tracking-wider mt-2">Erosi &amp; Karstifikasi</h3>
+          <p class="text-xs text-[#F2ECE1]/80 mt-2 leading-relaxed">Arus sungai memahat tebing luar; air hujan melarutkan lorong dalam gua.</p>
+        </div>
+        <div>
+          <div class="font-serif-editorial text-4xl text-[#D15B27] font-semibold">04</div>
+          <h3 class="font-semibold text-sm uppercase tracking-wider mt-2">Eksposur Saguling</h3>
+          <p class="text-xs text-[#F2ECE1]/80 mt-2 leading-relaxed">Pengalihan debit PLTA menyingkap batuan purba sebagai laboratorium alam.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FASILITAS & TARIF -->
+  <section id="fasilitas" class="bg-[#F2ECE1] text-[#1F2421] py-20 px-6">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-6 space-y-4">
+        <span class="text-xs uppercase tracking-[0.25em] text-[#2B6E8C] font-semibold">Kawasan Wisata</span>
+        <h2 class="font-serif-editorial text-4xl font-semibold">Fasilitas &amp; Pengalaman Pendukung</h2>
+        <p class="text-sm text-[#68563E] leading-relaxed">
+          Selain edukasi batuan karst, kawasan Sanghyang Kenit dilengkapi fasilitas pendukung untuk kunjungan keluarga maupun rombongan.
+        </p>
+        <button onclick="openDetail('tarif')" class="px-5 py-3 bg-[#1F2421] text-[#F2ECE1] text-xs font-semibold uppercase tracking-widest rounded-sm hover:bg-[#D15B27] transition">
+          Lihat Daftar Tarif Resmi (9 Nov 2026)
+        </button>
+      </div>
+      <div class="lg:col-span-6 grid grid-cols-2 gap-4 text-xs">
+        <div class="border-t border-[#68563E]/30 pt-3">
+          <div class="font-semibold text-sm">Parkir Terpisah</div>
+          <p class="text-[#68563E] mt-1">Motor, mobil, travel, hingga bus.</p>
+        </div>
+        <div class="border-t border-[#68563E]/30 pt-3">
+          <div class="font-semibold text-sm">Toilet Umum</div>
+          <p class="text-[#68563E] mt-1">Terpisah pria/wanita &amp; terawat.</p>
+        </div>
+        <div class="border-t border-[#68563E]/30 pt-3">
+          <div class="font-semibold text-sm">Kafe &amp; UMKM</div>
+          <p class="text-[#68563E] mt-1">Area santai tepi sungai &amp; paket liwet.</p>
+        </div>
+        <div class="border-t border-[#68563E]/30 pt-3">
+          <div class="font-semibold text-sm">Villa A-Frame &amp; Aula</div>
+          <p class="text-[#68563E] mt-1">Penginapan &amp; gedung serbaguna.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FOOTER & CTA WHATSAPP -->
+  <footer id="kontak" class="bg-[#1F2421] text-[#F2ECE1] py-20 px-6 text-center border-t border-white/10">
+    <div class="max-w-2xl mx-auto space-y-5">
+      <span class="text-xs uppercase tracking-[0.28em] text-[#D15B27] font-semibold">Rencanakan Kunjungan</span>
+      <h2 class="font-serif-editorial text-4xl sm:text-5xl font-semibold">
+        Mulai Ekspedisi &amp; Lindungi Warisan Bumi
+      </h2>
+      <p class="text-sm text-[#F2ECE1]/70">
+        Hubungi pengelola untuk mengecek kondisi debit air hari ini, ketersediaan pemandu caving, atau reservasi rombongan.
+      </p>
+      <div class="pt-2">
+        <a href="https://wa.me/62859110073518?text=Halo%20Pengelola%20Sanghyang%20Kenit%2C%20saya%20ingin%20bertanya%20seputar%20kunjungan%20dan%20kondisi%20debit%20air." target="_blank" rel="noopener" class="inline-block px-8 py-4 bg-[#D15B27] hover:bg-[#b84c1e] text-white text-xs font-semibold uppercase tracking-[0.2em] rounded-sm transition">
+          Chat WhatsApp (0859-1100-73518)
+        </a>
+      </div>
+      <p class="text-[11px] text-[#F2ECE1]/45 pt-8">
+        Beyond The Landscape • Kampung Cisameng, Rajamandala Kulon, Cipatat, Kab. Bandung Barat
+      </p>
+    </div>
+  </footer>
+
+  <!-- MODAL DETAIL -->
+  <div id="detail-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeDetail()">
+    <div class="bg-[#F2ECE1] text-[#1F2421] max-w-lg w-full p-8 shadow-2xl modal-enter relative rounded-sm" onclick="event.stopPropagation()">
+      <button onclick="closeDetail()" class="absolute top-5 right-5 text-sm font-bold text-[#68563E] hover:text-[#1F2421]">✕</button>
+      <span id="modal-tag" class="text-[10px] font-bold uppercase tracking-[0.2em] text-[#D15B27]"></span>
+      <h3 id="modal-title" class="font-serif-editorial text-3xl font-semibold mt-1"></h3>
+      <div id="modal-body" class="text-sm leading-relaxed text-[#1F2421]/85 mt-4 space-y-3"></div>
+      <button onclick="closeDetail()" class="mt-6 w-full py-3 bg-[#1F2421] text-[#F2ECE1] text-xs font-semibold uppercase tracking-widest rounded-sm">
+        Tutup
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const detailContent = {
+      formasi: {
+        tag: 'Geologi',
+        title: 'Formasi Rajamandala',
+        body: '<p>Kawasan karst Sanghyang Kenit merupakan bagian dari <strong>Formasi Rajamandala</strong> (Oligosen–Miosen, ±25 juta tahun lalu) yang berasal dari endapan terumbu karang penghalang dan organisme laut purba (fasies <em>miliolid packstone</em>).</p>'
+      },
+      titik2: {
+        tag: 'Zona Luar',
+        title: 'Tebing Bedding & Karren',
+        body: '<p>Terbentuk oleh erosi mekanik dan abrasi arus Sungai Citarum Purba. Ciri utamanya adalah lapisan batugamping (<em>bedding</em>) dan alur mikro (<em>karren/lapies</em>) berwarna putih–krem terang yang tersingkap akibat pengalihan sebagian debit sungai pasca Bendungan Saguling.</p>'
+      },
+      titik3: {
+        tag: 'Transisi',
+        title: 'Ambang Mulut Gua',
+        body: '<p>Batas peralihan dari cahaya matahari penuh menuju lorong gelap. Area ini merupakan titik terbaik untuk memindai QR Code microsite karena sinyal seluler akan melemah saat memasuki gua.</p>'
+      },
+      titik4: {
+        tag: 'Zona Dalam',
+        title: 'Proses Karstifikasi',
+        body: '<p>Lorong gua terbentuk dari proses pelarutan kimiawi: air hujan bercampur CO₂ menjadi asam karbonat lemah yang melarutkan batugamping (CaCO₃) sedikit demi sedikit.</p>'
+      },
+      titik5: {
+        tag: 'Speleotem',
+        title: 'Stalaktit, Stalakmit & Fauna',
+        body: '<p>Tetesan air kaya mineral yang menguapkan CO₂ mengendapkan kalsit menjadi <strong>stalaktit</strong> (menggantung di atap) dan <strong>stalakmit</strong> (di lantai). Lorong gelap ini juga menjadi habitat jangkrik gua (<em>Rhaphidophora</em> sp.).</p>'
+      },
+      konservasi: {
+        tag: 'Konservasi',
+        title: 'Foto Boleh, Sentuh Jangan',
+        body: '<p>Batuan karst berpori dan rapuh. Minyak alami dari tangan manusia dapat menutup pori mineral dan <strong>menghentikan pertumbuhan stalaktit/stalakmit</strong>. Kawasan karst juga berfungsi vital sebagai penyimpan dan penyaring air tanah alami.</p>'
+      },
+      tarif: {
+        tag: 'Acuan 9 Nov 2026',
+        title: 'Ringkasan Tarif Resmi',
+        body: '<ul class="space-y-1.5 text-xs"><li>• Tiket Masuk Domestik: <strong>Rp8.000</strong> | Mancanegara: <strong>Rp25.000</strong></li><li>• Caving Pendek 200 m: <strong>Rp25.000</strong></li><li>• Caving Jauh 600 m: <strong>Rp150.000</strong></li><li>• Rafting / Body Rafting / Rappelling: <strong>Rp150.000</strong></li><li>• Camping: <strong>Rp25.000</strong> | Perahu Rute Pendek: <strong>Rp25.000</strong></li><li>• Parkir: Motor Rp2rb, Mobil Rp5rb, Travel Rp15rb, Bus Rp25rb</li></ul>'
+      }
+    };
+
+    function openDetail(key) {
+      const data = detailContent[key];
+      if (!data) return;
+      document.getElementById('modal-tag').innerHTML = data.tag;
+      document.getElementById('modal-title').innerHTML = data.title;
+      document.getElementById('modal-body').innerHTML = data.body;
+      document.getElementById('detail-modal').classList.remove('hidden');
+    }
+
+    function closeDetail() {
+      document.getElementById('detail-modal').classList.add('hidden');
+    }
+  </script>
+</body>
+</html>
